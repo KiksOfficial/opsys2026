@@ -7,10 +7,10 @@ Markdowni tabeli veergude loetavuse huvides on nõutud ekraanipildid (ülesanded
 | Ülesanne | Linux | Windows | Linuxis kasutatud käsklus | Windowsis kasutatud tööriist ja väli |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | 217 | 150 | `ps aux \| wc -l` | Task Manager -> Jõudlus -> Protsessid |
-| 2 | /usr/lib/systemd/systemd | smss.exe | ps aux -> Start | Process Explorer -> Start Time |
+| 2 | /usr/lib/systemd/systemd | smss.exe | ps aux -> START | Process Explorer -> Start Time |
 | 3 | avahi, _chrony, colord, cups-br+, lp, marcus, message+, polkitd, root, rtkit, syslog, systemd+ | UMFD-0, UMFD-1, MarcusAriston, SYSTEM, DWM-1 | `ps aux \| awk '{print $1}' \| sort \| uniq` | Process Explorer -> User Name |
-| 4 | 14 min | 26 min | fastfetch -> Uptime | Tegumihaldur -> Jõudlus -> Tööaeg |
-| 5 | kworker/2:2-cgroup_free | DismHost.exe | ps aux -> start | Process Explorer -> Start Time |
+| 4 | 14 min | 26 min | fastfetch -> Uptime | Task Manager -> Jõudlus -> Tööaeg |
+| 5 | kworker/2:2-cgroup_free | DismHost.exe | ps aux -> START | Process Explorer -> Start Time |
 | 6 | htop ~2% | Enim CPU aega võtab procexp64.exe 2–3% | htop -> CPU% | Process Explorer -> CPU|
 | 7 | snapd | Enim virtuaalmälu võtab msedgewebview2.exe | htop -> VIRT | Process Explorer -> Virtual Size |
 | 8 | miriway-shell | explorer.exe | htop -> RES | Process Explorer -> Working Set |

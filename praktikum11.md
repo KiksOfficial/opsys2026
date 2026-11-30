@@ -1,4 +1,6 @@
-
+# Praktikum 11 Sissejuhatus võrgutehnoloogiasse
+---
+Selles praktikumis lõin kolm virtuaalmasinat (ruuter1, ruuter2 ja klient) ning suunasin võrguliiklust läbi vahepealsete alamvõrkude, et jõuda lõppseadmest internetiühenduseni. Praktikumi käigus seadistasin Linuxis IPv4-aadresse, CIDR-maske, võrgu- ja leviaadresse, lisasin staatilised routingud ning lülitasin ruuterites sisse pakettide edastamise (IP forwarding). Samuti tutvusin NAT / IP masquerade ja DNS-nimelahenduse tööpõhimõtetega ning kasutasin käske ip, ping ja mtr ühenduste testimiseks ja tõrgete lahendamiseks.
 
 # Ülesanne 1
 <img width="1203" height="656" alt="Screenshot 2026-11-17 at 19 29 36" src="https://github.com/user-attachments/assets/cff5b2c9-0500-4abc-b342-2b46fe356736" />

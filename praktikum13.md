@@ -92,3 +92,4 @@ astendus $1 $2
 
 <img width="1440" height="900" alt="Screenshot 2026-12-06 at 08 19 56" src="https://github.com/user-attachments/assets/261515ea-4245-476f-8232-141a248d6cb4" />
 
+<img width="1440" height="900" alt="Screenshot 2026-12-06 at 08 23 14" src="https://github.com/user-attachments/assets/c86e91f3-fad1-47ef-83c8-2a979055adc1" />

@@ -1,5 +1,6 @@
-# Praktikum 13 Skriptimine Linuxis
+# Praktikum 13 – Skriptimine Linuxis
 ---
+Antud praktikumis harjutasin käsureaskriptide kirjutamist Linuxis Bashi abil. Õppisin koostama lihtsamaid skripte, kontrollima nende kvaliteeti ja vigu shellcheck tööriistaga, looma skripte tehisintellekti abiga ning paigaldasin ka lokaalse tehisaru.
 
 # Ülesanne 1 2 3
 ```bash

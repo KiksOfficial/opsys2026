@@ -3,7 +3,7 @@
 # $sisu: väljastatav sisu
 function valjasta{
 	param ($nr, $param, $sisu)
-	$fail = ".\tulemus.txt"
+	$fail = ".\marcus_kikerpill.out.txt"
 	$aeg = Get-Date -Format "HH:mm:ss.fff"
 	if($sisu -eq $null){
 		$rida = "$nr.	$aeg	${param}:	NULL"
@@ -36,14 +36,12 @@ $win_ver = (Get-CimInstance Win32_OperatingSystem).Caption
 $p1_sisu = "Masin: $masina_nimi | PS: $powershell_ver | Windows: $win_ver"
 
 # Kogub aktiivsete võrgukaartide IP-aadressid, alamvõrgumaskid, lüüsid, DHCP oleku ja MAC-aadressid.
-$vorgu_info = Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "IPEnabled = True" |
-    Select-Object Description,
+$vorgu_info = Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "IPEnabled = True" | Select-Object Description,
         @{Name="IPAddress"; Expression={ $_.IPAddress -join ", " }},
         @{Name="SubnetMask"; Expression={ $_.IPSubnet -join ", " }},
         @{Name="DefaultGateway"; Expression={ $_.DefaultIPGateway -join ", " }},
         DHCPEnabled,
-        MACAddress |
-    Format-List
+        MACAddress | Format-List
 
 # Salvestab arvuti üldised riistvaraandmed, et sealt füüsilise mälu mahtu lugeda.
 $comp_sys = Get-CimInstance Win32_ComputerSystem
@@ -56,15 +54,11 @@ $ram = [math]::Round($comp_sys.TotalPhysicalMemory / 1GB, 2)
 $p3_sisu = "CPU: $($cpu.Name) | RAM: $ram GB"
 
 # Küsib videokaardi nime, draiveri versiooni ja kuupäeva ning arvutab ekraani eraldusvõime.
-$gpu = Get-CimInstance Win32_VideoController |
-    Select-Object Name, DriverVersion, DriverDate,
-        @{Name="Resolution"; Expression={ "$($_.CurrentHorizontalResolution)x$($_.CurrentVerticalResolution)" }} |
-    Format-List
+$gpu = Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion, DriverDate,
+	@{Name="Resolution"; Expression={ "$($_.CurrentHorizontalResolution)x$($_.CurrentVerticalResolution)" }} | Format-List
 
 # Küsib süsteemi ühendatud füüsiliste ketaste andmed ja teisendab nende mahu gigabaitideks.
-$kettad = Get-Disk |
-    Select-Object Number, FriendlyName, PartitionStyle, @{Name="SizeGB"; Expression={ [math]::Round($_.Size / 1GB, 2) }} |
-    Out-String
+$kettad = Get-Disk | Select-Object Number, FriendlyName, PartitionStyle, @{Name="SizeGB"; Expression={ [math]::Round($_.Size / 1 GB, 2) }} | Out-String
 
 # Leiab C-ketta vaba ruumi gigabaitides ja ühendab selle füüsiliste ketaste nimekirjaga.
 $c_vaba = [math]::Round((Get-CimInstance Win32_LogicalDisk -Filter "DeviceID = 'C:'").FreeSpace / 1GB, 2)

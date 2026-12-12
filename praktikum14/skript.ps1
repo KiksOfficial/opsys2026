@@ -85,7 +85,7 @@ $kuupaev_aeg = Get-Date -Format "dd.MM.yyyy HH:mm:ss"
 
 # Väljastab kõik kogutud süsteemiandmed järjekorras ekraanile ja tulemuste faili.
 Valjasta 1 "Masin, PS ja Windows" $p1_sisu
-Valjasta 2 "Vorgukonfiguratsioon" $vorgu_info
+Valjasta 2 "Vorgu konfiguratsioon" $vorgu_info
 Valjasta 3 "CPU ja RAM" $p3_sisu
 Valjasta 4 "GPU" $gpu
 Valjasta 5 "Kettad" $p5_sisu

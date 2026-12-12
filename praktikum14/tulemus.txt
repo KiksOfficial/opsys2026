@@ -1,0 +1,308 @@
+0.	06:32:27.653	ALGUS:	Aeg: Saturday 12/12/2026 06:32 +02:00 Teostaja: Marcus
+
+1.	06:32:32.217	Masin, PS ja Windows:	Masin: DESKTOP-RV3LMB3 | PS: 5.1.26100.10248 | Windows: Microsoft Windows 11 Pro
+
+2.	06:32:32.219	Vorgu konfiguratsioon:
+
+
+Description    : Realtek Gaming 2.5GbE Family Controller
+IPAddress      : 192.168.1.245, fe80::80fa:3ca8:7835:ca3e
+SubnetMask     : 255.255.255.0, 64
+DefaultGateway : 192.168.1.1
+DHCPEnabled    : True
+MACAddress     : 9C:6B:00:5E:1A:C8
+
+
+
+
+3.	06:32:32.227	CPU ja RAM:	CPU: AMD Ryzen 7 7800X3D 8-Core Processor            | RAM: 31.08 GB
+
+4.	06:32:32.229	GPU:
+
+
+Name          : AMD Radeon(TM) Graphics
+DriverVersion : 32.0.21042.62
+DriverDate    : 9/18/2026 03:00:00
+Resolution    : x
+
+Name          : NVIDIA GeForce RTX 4070 Ti
+DriverVersion : 32.0.16.2101
+DriverDate    : 10/19/2026 03:00:00
+Resolution    : 1920x1080
+
+
+
+
+5.	06:32:32.232	Kettad:	C: vaba ruum: 399.03 GB
+Number FriendlyName          PartitionStyle SizeGB
+------ ------------          -------------- ------
+     0 KINGSTON SA400S37480G GPT            447.13
+     1 XPG SPECTRIX S40G     GPT            953.87
+
+6.	06:32:32.233	PCI draiverid:
+
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard ISA bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : AMD SMBus
+Manufacturer  : Advanced Micro Devices, Inc
+DriverVersion : 5.12.0.44
+
+Description   : USB xHCI Compliant Host Controller
+Manufacturer  : Generic USB xHCI Host Controller
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Root Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : High Definition Audio Controller
+Manufacturer  : Microsoft
+DriverVersion : 10.0.26100.10248
+
+Description   : USB xHCI Compliant Host Controller
+Manufacturer  : Generic USB xHCI Host Controller
+DriverVersion : 10.0.26100.10248
+
+Description   : USB xHCI Compliant Host Controller
+Manufacturer  : Generic USB xHCI Host Controller
+DriverVersion : 10.0.26100.10248
+
+Description   : AMD PSP 11.0 Device
+Manufacturer  : Advanced Micro Devices Inc.
+DriverVersion : 5.43.0.0
+
+Description   : High Definition Audio Controller
+Manufacturer  : Microsoft
+DriverVersion : 10.0.26100.10248
+
+Description   : AMD Radeon(TM) Graphics
+Manufacturer  : Advanced Micro Devices, Inc.
+DriverVersion : 32.0.21042.62
+
+Description   : PCI Express Root Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : Standard NVM Express Controller
+Manufacturer  : Standard NVM Express Controller
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Root Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : Standard SATA AHCI Controller
+Manufacturer  : Standard SATA AHCI Controller
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : USB xHCI Compliant Host Controller
+Manufacturer  : Generic USB xHCI Host Controller
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : Realtek Gaming 2.5GbE Family Controller
+Manufacturer  : Realtek
+DriverVersion : 10.53.1001.2021
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Downstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Upstream Switch Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI Express Root Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : High Definition Audio Controller
+Manufacturer  : Microsoft
+DriverVersion : 10.0.26100.10248
+
+Description   : NVIDIA GeForce RTX 4070 Ti
+Manufacturer  : NVIDIA
+DriverVersion : 32.0.16.2101
+
+Description   : PCI Express Root Port
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.10248
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+Description   : PCI standard host CPU bridge
+Manufacturer  : (Standard system devices)
+DriverVersion : 10.0.26100.9974
+
+
+
+
+7.	06:32:32.250	Kasutajad:
+
+
+Name         : Administrator
+Description  : Built-in account for administering the computer/domain
+LocalAccount : True
+Disabled     : True
+
+Name         : DefaultAccount
+Description  : A user account managed by the system.
+LocalAccount : True
+Disabled     : True
+
+Name         : Guest
+Description  : Built-in account for guest access to the computer/domain
+LocalAccount : True
+Disabled     : True
+
+Name         : PC
+Description  : 
+LocalAccount : True
+Disabled     : False
+
+Name         : WDAGUtilityAccount
+Description  : A user account managed and used by the system for Windows Defender Application Guard scenarios.
+LocalAccount : True
+Disabled     : True
+
+
+
+
+8.	06:32:32.255	Protsesside arv:	214
+
+9.	06:32:32.256	10 viimast protsessi:
+
+
+ProcessName : firefox
+Id          : 2896
+StartTime   : 12/12/2026 06:32:11
+
+ProcessName : firefox
+Id          : 2564
+StartTime   : 12/12/2026 06:32:09
+
+ProcessName : firefox
+Id          : 18328
+StartTime   : 12/12/2026 06:32:05
+
+ProcessName : RuntimeBroker
+Id          : 3820
+StartTime   : 12/12/2026 06:31:35
+
+ProcessName : ShellExperienceHost
+Id          : 2372
+StartTime   : 12/12/2026 06:31:35
+
+ProcessName : Notepad
+Id          : 18676
+StartTime   : 12/12/2026 06:31:10
+
+ProcessName : Notepad
+Id          : 17012
+StartTime   : 12/12/2026 06:31:10
+
+ProcessName : WindowsTerminal
+Id          : 14076
+StartTime   : 12/12/2026 06:30:17
+
+ProcessName : OpenConsole
+Id          : 14332
+StartTime   : 12/12/2026 06:30:17
+
+ProcessName : conhost
+Id          : 23712
+StartTime   : 12/12/2026 06:30:17
+
+
+
+
+10.	06:32:32.261	Kuupaev ja kellaaeg:	12.12.2026 06:32:32
+
+*.	06:32:32.275	TEHTUD:	4617
+
+
+

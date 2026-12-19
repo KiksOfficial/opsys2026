@@ -8,3 +8,5 @@
 <img width="1617" height="347" alt="screenshot-yl1 1" src="https://github.com/user-attachments/assets/7c17ec9b-f777-44f7-a167-20be4af8c430" />
 
 <img width="989" height="284" alt="screenshot-20261219-113010" src="https://github.com/user-attachments/assets/0d0f3e70-f751-4655-844c-2ce26a6769fe" />
+
+<img width="1237" height="417" alt="{3D62500A-2A60-4AB4-A999-F0C5278C8BDA}" src="https://github.com/user-attachments/assets/203821d2-da87-4961-9af1-4951827748ad" />

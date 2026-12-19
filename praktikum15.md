@@ -27,3 +27,5 @@
 # Ülesanne 6
 
 <img width="989" height="284" alt="screenshot-20261219-113010" src="https://github.com/user-attachments/assets/0d0f3e70-f751-4655-844c-2ce26a6769fe" />
+
+<img width="1102" height="816" alt="screenshot-20261219-104820" src="https://github.com/user-attachments/assets/a1119022-36cd-4a3e-9a61-1cba42b2ef83" />

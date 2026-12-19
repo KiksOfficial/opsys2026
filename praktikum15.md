@@ -4,9 +4,6 @@
 
 <img width="1617" height="347" alt="screenshot-yl1 1" src="https://github.com/user-attachments/assets/7c17ec9b-f777-44f7-a167-20be4af8c430" />
 
-
-
-
 # Ülesanne 2
 
 <img width="1442" height="355" alt="screenshot-20261219-091950" src="https://github.com/user-attachments/assets/dbb802b8-73e9-4c91-aa06-edc4e87f919c" />
@@ -18,18 +15,21 @@
 
 # Ülesanne 3
 
+<img width="1920" height="1200" alt="ulesanne-15-3" src="https://github.com/user-attachments/assets/300a6abf-ac10-4aa8-8fc7-a0577674b48f" />
+
 
 # Ülesanne 4
+
+<img width="1237" height="417" alt="{3D62500A-2A60-4AB4-A999-F0C5278C8BDA}" src="https://github.com/user-attachments/assets/203821d2-da87-4961-9af1-4951827748ad" />
+
 
 # Ülesanne 5
 
 # Ülesanne 6
 
-<img width="1920" height="1200" alt="ulesanne-15-3" src="https://github.com/user-attachments/assets/300a6abf-ac10-4aa8-8fc7-a0577674b48f" />
 
 
 
 
 <img width="989" height="284" alt="screenshot-20261219-113010" src="https://github.com/user-attachments/assets/0d0f3e70-f751-4655-844c-2ce26a6769fe" />
 
-<img width="1237" height="417" alt="{3D62500A-2A60-4AB4-A999-F0C5278C8BDA}" src="https://github.com/user-attachments/assets/203821d2-da87-4961-9af1-4951827748ad" />
